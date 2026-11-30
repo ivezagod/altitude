@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altitude | Guided mountain expeditions (concept site)</title>
+<meta name="description" content="Altitude is a concept site for a mountain expedition studio: hand-coded, animated, no libraries.">
+<meta property="og:title" content="Altitude | Guided mountain expeditions">
+<meta property="og:description" content="A hand-coded, animated concept site.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230a0c0f%27/%3E%3Cpath d=%27M4 25 L13 9 L18 17 L21 13 L28 25 Z%27 fill=%27%23ff5a1f%27/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="home">
+<div id="page-top" tabindex="-1"></div>
+	<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<header class="nav">
+	<a class="nav__logo" href="./">ALTITUDE<sup>®</sup></a>
+	<button class="nav__toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+	<nav class="nav__links">
+		<a href="#manifesto">Manifesto</a>
+		<a href="#expeditions">Expeditions</a>
+		<a href="#approach">Approach</a>
+		<a href="#gallery">Gallery</a>
+		<a class="nav__cta" href="#contact" data-magnetic>Plan a climb</a>
+	</nav>
+</header>
+<div class="loader" aria-hidden="true"><span class="loader__num">0</span><span class="loader__label">metres</span></div>
+<main id="top">
+<section class="hero">
+	<div class="hero__sky" data-depth="0.05"></div>
+	<canvas class="hero__snow" aria-hidden="true"></canvas>
+	<div class="hero__sun" data-depth="0.12"></div>
+	<div class="photo" data-parallax style="background-image:url('assets/img/hero.jpg')"></div>	<svg class="hero__ridge hero__ridge--far" data-depth="0.18" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,49 L46,61 L92,19 L138,56 L185,27 L231,98 L277,103 L323,134 L369,124 L415,119 L462,177 L508,224 L554,127 L600,135 L646,108 L692,114 L738,110 L785,63 L831,20 L877,27 L923,12 L969,73 L1015,52 L1062,109 L1108,66 L1154,152 L1200,134 L1200,400 Z"/></svg>
+	<svg class="hero__ridge hero__ridge--mid" data-depth="0.3" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,90 L46,145 L92,147 L138,153 L185,162 L231,201 L277,174 L323,226 L369,214 L415,274 L462,243 L508,229 L554,229 L600,264 L646,181 L692,239 L738,180 L785,189 L831,135 L877,196 L923,131 L969,137 L1015,135 L1062,169 L1108,104 L1154,120 L1200,122 L1200,400 Z"/></svg>
+	<svg class="hero__ridge hero__ridge--near" data-depth="0.5" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,301 L46,310 L92,319 L138,329 L185,278 L231,318 L277,241 L323,246 L369,237 L415,254 L462,242 L508,231 L554,208 L600,286 L646,229 L692,275 L738,263 L785,330 L831,296 L877,309 L923,280 L969,295 L1015,266 L1062,303 L1108,248 L1154,287 L1200,253 L1200,400 Z"/></svg>
+	<div class="hero__content">
+		<p class="eyebrow hero__eyebrow">Guided mountain expeditions · Est. 2011</p>
+		<h1 class="hero__title">
+			<span class="line"><span data-split>Go where</span></span>
+			<span class="line"><span data-split>the map</span></span>
+			<span class="line"><em data-split>runs out.</em></span>
+		</h1>
+		<div class="hero__foot">
+			<p>Small teams, patient guides and routes that most people only see in photographs.</p>
+			<a class="btn" href="#expeditions" data-magnetic><span>See the expeditions</span><i>→</i></a>
+		</div>
+	</div>
+	<div class="hero__meta" aria-hidden="true">
+		<span>27.9881° N · 86.9250° E</span>
+		<span class="hero__alt"><b data-altimeter>0</b> m</span>
+		<span class="hero__scroll">Scroll</span>
+	</div>
+</section>
+<div class="marquee" aria-hidden="true">
+	<div class="marquee__track">
+					<span>Himalaya</span><i>✦</i><span>Patagonia</span><i>✦</i><span>Alps</span><i>✦</i><span>Karakoram</span><i>✦</i><span>Andes</span><i>✦</i><span>Dolomites</span><i>✦</i><span>Lofoten</span><i>✦</i>
+					<span>Himalaya</span><i>✦</i><span>Patagonia</span><i>✦</i><span>Alps</span><i>✦</i><span>Karakoram</span><i>✦</i><span>Andes</span><i>✦</i><span>Dolomites</span><i>✦</i><span>Lofoten</span><i>✦</i>
+			</div>
+</div>
+<section class="manifesto" id="manifesto">
+	<p class="eyebrow" data-reveal>01 · Manifesto</p>
+	<p class="manifesto__text" data-words>We believe the best days of your life are spent slightly out of breath. So we take small teams to high places, move slowly, and let the mountain set the schedule.</p>
+	<div class="manifesto__grid">
+		<div class="manifesto__media" data-clip>	<div class="art" style="--h:235">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,109 L46,136 L92,176 L138,204 L185,188 L231,168 L277,134 L323,183 L369,102 L415,113 L462,88 L508,116 L554,93 L600,68 L646,58 L692,119 L738,75 L785,160 L831,156 L877,162 L923,136 L969,198 L1015,164 L1062,170 L1108,158 L1154,141 L1200,120 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,149 L46,229 L92,166 L138,252 L185,233 L231,275 L277,285 L323,288 L369,249 L415,281 L462,196 L508,178 L554,165 L600,180 L646,169 L692,223 L738,221 L785,254 L831,224 L877,280 L923,239 L969,237 L1015,245 L1062,229 L1108,154 L1154,202 L1200,171 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/about.jpg')"></div>	</div>
+	</div>
+		<ul class="stats">
+			<li data-reveal><b data-count="14">0</b><span>years guiding</span></li>
+			<li data-reveal><b data-count="212">0</b><span>summits reached</span></li>
+			<li data-reveal><b data-count="38">0</b><span>countries explored</span></li>
+			<li data-reveal><b data-count="6">0</b><span>climbers per team, at most</span></li>
+		</ul>
+	</div>
+</section>
+<section class="trips" id="expeditions">
+	<div class="trips__sticky">
+		<header class="trips__head">
+			<p class="eyebrow">02 · Expeditions</p>
+			<h2>Five routes<br><em>for this season</em></h2>
+			<p class="trips__hint">Keep scrolling →</p>
+		</header>
+		<div class="trips__track">
+							<article class="card" data-tilt>
+						<div class="art" style="--h:47">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,158 L46,183 L92,149 L138,173 L185,80 L231,112 L277,79 L323,128 L369,92 L415,122 L462,47 L508,97 L554,109 L600,115 L646,107 L692,137 L738,95 L785,147 L831,129 L877,175 L923,158 L969,195 L1015,178 L1062,205 L1108,151 L1154,188 L1200,158 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,222 L46,274 L92,265 L138,255 L185,274 L231,255 L277,195 L323,249 L369,162 L415,213 L462,189 L508,189 L554,172 L600,187 L646,188 L692,240 L738,223 L785,288 L831,257 L877,266 L923,277 L969,243 L1015,216 L1062,238 L1108,237 L1154,214 L1200,159 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/trip-1.jpg')"></div>	</div>
+						<span class="card__num">01</span>
+					<div class="card__body">
+						<p class="card__region">Himalaya, Nepal</p>
+						<h3>Khumbu Traverse</h3>
+						<ul><li>5,545 m</li><li>16 days</li><li>Demanding</li></ul>
+					</div>
+				</article>
+							<article class="card" data-tilt>
+						<div class="art" style="--h:94">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,82 L46,112 L92,93 L138,59 L185,82 L231,115 L277,56 L323,129 L369,155 L415,151 L462,127 L508,182 L554,162 L600,215 L646,149 L692,154 L738,111 L785,121 L831,100 L877,78 L923,85 L969,106 L1015,50 L1062,113 L1108,99 L1154,125 L1200,115 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,240 L46,252 L92,203 L138,235 L185,159 L231,242 L277,185 L323,189 L369,213 L415,258 L462,250 L508,309 L554,258 L600,274 L646,244 L692,275 L738,231 L785,187 L831,183 L877,212 L923,154 L969,226 L1015,195 L1062,245 L1108,231 L1154,320 L1200,277 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/trip-2.jpg')"></div>	</div>
+						<span class="card__num">02</span>
+					<div class="card__body">
+						<p class="card__region">Patagonia, Argentina</p>
+						<h3>Fitz Roy Circuit</h3>
+						<ul><li>3,405 m</li><li>11 days</li><li>Moderate</li></ul>
+					</div>
+				</article>
+							<article class="card" data-tilt>
+						<div class="art" style="--h:141">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,86 L46,85 L92,109 L138,107 L185,116 L231,182 L277,128 L323,174 L369,191 L415,173 L462,127 L508,125 L554,64 L600,117 L646,51 L692,152 L738,116 L785,115 L831,166 L877,165 L923,141 L969,172 L1015,159 L1062,172 L1108,72 L1154,68 L1200,96 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,205 L46,239 L92,189 L138,249 L185,204 L231,206 L277,178 L323,165 L369,148 L415,223 L462,161 L508,197 L554,211 L600,247 L646,233 L692,254 L738,222 L785,251 L831,225 L877,276 L923,248 L969,315 L1015,253 L1062,249 L1108,263 L1154,283 L1200,205 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/trip-3.jpg')"></div>	</div>
+						<span class="card__num">03</span>
+					<div class="card__body">
+						<p class="card__region">Alps, France to Switzerland</p>
+						<h3>Haute Route</h3>
+						<ul><li>3,790 m</li><li>8 days</li><li>Moderate</li></ul>
+					</div>
+				</article>
+							<article class="card" data-tilt>
+						<div class="art" style="--h:188">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,71 L46,127 L92,94 L138,166 L185,154 L231,130 L277,118 L323,186 L369,130 L415,189 L462,159 L508,222 L554,186 L600,154 L646,170 L692,195 L738,131 L785,129 L831,85 L877,97 L923,69 L969,77 L1015,40 L1062,80 L1108,77 L1154,117 L1200,79 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,193 L46,192 L92,163 L138,183 L185,197 L231,227 L277,227 L323,229 L369,261 L415,247 L462,279 L508,315 L554,257 L600,256 L646,266 L692,261 L738,212 L785,240 L831,196 L877,211 L923,190 L969,185 L1015,167 L1062,238 L1108,245 L1154,260 L1200,261 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/trip-4.jpg')"></div>	</div>
+						<span class="card__num">04</span>
+					<div class="card__body">
+						<p class="card__region">Andes, Peru</p>
+						<h3>Cordillera Blanca</h3>
+						<ul><li>5,947 m</li><li>14 days</li><li>Expert</li></ul>
+					</div>
+				</article>
+							<article class="card" data-tilt>
+						<div class="art" style="--h:235">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,109 L46,136 L92,176 L138,204 L185,188 L231,168 L277,134 L323,183 L369,102 L415,113 L462,88 L508,116 L554,93 L600,68 L646,58 L692,119 L738,75 L785,160 L831,156 L877,162 L923,136 L969,198 L1015,164 L1062,170 L1108,158 L1154,141 L1200,120 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,149 L46,229 L92,166 L138,252 L185,233 L231,275 L277,285 L323,288 L369,249 L415,281 L462,196 L508,178 L554,165 L600,180 L646,169 L692,223 L738,221 L785,254 L831,224 L877,280 L923,239 L969,237 L1015,245 L1062,229 L1108,154 L1154,202 L1200,171 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/trip-5.jpg')"></div>	</div>
+						<span class="card__num">05</span>
+					<div class="card__body">
+						<p class="card__region">Arctic Norway</p>
+						<h3>Lofoten Ridgelines</h3>
+						<ul><li>1,146 m</li><li>6 days</li><li>Easy going</li></ul>
+					</div>
+				</article>
+						<a class="card card--more" href="#contact"><span>Something<br>custom?</span><i>→</i></a>
+		</div>
+	</div>
+</section>
+<section class="approach" id="approach">
+	<div class="approach__intro">
+		<p class="eyebrow" data-reveal>03 · Approach</p>
+		<h2 data-reveal>Four steps<br><em>to the top</em></h2>
+	</div>
+	<ol class="steps">
+		<span class="steps__line" aria-hidden="true"><i></i></span>
+					<li class="step" data-reveal>
+				<span class="step__num">01</span>
+				<h3>Talk</h3>
+				<p>One call to learn how you move, what you have climbed and what scares you. No sales script.</p>
+			</li>
+					<li class="step" data-reveal>
+				<span class="step__num">02</span>
+				<h3>Train</h3>
+				<p>A twelve-week plan built around your week, with a guide checking in on every block.</p>
+			</li>
+					<li class="step" data-reveal>
+				<span class="step__num">03</span>
+				<h3>Travel</h3>
+				<p>Permits, porters, gear and transfers are handled. You carry a day pack and your nerve.</p>
+			</li>
+					<li class="step" data-reveal>
+				<span class="step__num">04</span>
+				<h3>Climb</h3>
+				<p>Small rope teams, slow acclimatisation, and a turn-around time nobody argues with.</p>
+			</li>
+			</ol>
+</section>
+<section class="gallery" id="gallery">
+	<div class="gallery__head">
+		<p class="eyebrow" data-reveal>04 · Field notes</p>
+		<h2 data-reveal>Seen from <em>up there</em></h2>
+	</div>
+	<div class="gallery__grid">
+					<figure class="tile tile--1" data-clip>
+					<div class="art" style="--h:63">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,79 L46,109 L92,96 L138,132 L185,110 L231,145 L277,133 L323,224 L369,130 L415,148 L462,152 L508,124 L554,61 L600,119 L646,77 L692,88 L738,55 L785,155 L831,170 L877,208 L923,163 L969,190 L1015,149 L1062,138 L1108,76 L1154,130 L1200,93 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,223 L46,248 L92,242 L138,236 L185,171 L231,233 L277,180 L323,205 L369,171 L415,214 L462,185 L508,224 L554,165 L600,229 L646,204 L692,236 L738,233 L785,270 L831,221 L877,290 L923,280 L969,312 L1015,250 L1062,306 L1108,247 L1154,246 L1200,263 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-1.jpg')"></div>	</div>
+					<figcaption><span>01</span>First light on the tower</figcaption>
+			</figure>
+					<figure class="tile tile--2" data-clip>
+					<div class="art" style="--h:110">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,40 L46,95 L92,97 L138,103 L185,112 L231,151 L277,124 L323,176 L369,164 L415,224 L462,193 L508,179 L554,179 L600,214 L646,131 L692,189 L738,130 L785,139 L831,85 L877,146 L923,81 L969,87 L1015,85 L1062,119 L1108,54 L1154,70 L1200,72 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,210 L46,199 L92,200 L138,216 L185,181 L231,206 L277,195 L323,241 L369,218 L415,278 L462,224 L508,306 L554,277 L600,319 L646,276 L692,265 L738,213 L785,194 L831,192 L877,188 L923,147 L969,204 L1015,186 L1062,254 L1108,183 L1154,231 L1200,262 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-2.jpg')"></div>	</div>
+					<figcaption><span>02</span>Ridgelines in late sun</figcaption>
+			</figure>
+					<figure class="tile tile--3" data-clip>
+					<div class="art" style="--h:157">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,126 L46,162 L92,152 L138,212 L185,177 L231,198 L277,138 L323,146 L369,154 L415,157 L462,68 L508,81 L554,82 L600,102 L646,85 L692,83 L738,63 L785,99 L831,120 L877,156 L923,173 L969,195 L1015,167 L1062,196 L1108,136 L1154,172 L1200,83 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,155 L46,172 L92,159 L138,244 L185,253 L231,302 L277,259 L323,258 L369,269 L415,275 L462,190 L508,200 L554,192 L600,217 L646,160 L692,223 L738,220 L785,251 L831,232 L877,283 L923,252 L969,313 L1015,255 L1062,248 L1108,197 L1154,214 L1200,158 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-3.jpg')"></div>	</div>
+					<figcaption><span>03</span>The path to the spires</figcaption>
+			</figure>
+					<figure class="tile tile--4" data-clip>
+					<div class="art" style="--h:204">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,138 L46,193 L92,143 L138,169 L185,147 L231,137 L277,51 L323,87 L369,88 L415,91 L462,88 L508,108 L554,129 L600,223 L646,164 L692,171 L738,121 L785,144 L831,111 L877,127 L923,36 L969,112 L1015,53 L1062,135 L1108,149 L1154,167 L1200,180 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,183 L46,200 L92,224 L138,207 L185,244 L231,271 L277,244 L323,274 L369,261 L415,292 L462,238 L508,276 L554,241 L600,278 L646,245 L692,290 L738,214 L785,241 L831,187 L877,225 L923,156 L969,240 L1015,186 L1062,198 L1108,154 L1154,229 L1200,216 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-4.jpg')"></div>	</div>
+					<figcaption><span>04</span>Dawn at the glacier lake</figcaption>
+			</figure>
+					<figure class="tile tile--5" data-clip>
+					<div class="art" style="--h:251">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,148 L46,213 L92,149 L138,161 L185,96 L231,152 L277,128 L323,147 L369,73 L415,97 L462,79 L508,113 L554,72 L600,133 L646,54 L692,77 L738,112 L785,169 L831,135 L877,163 L923,115 L969,158 L1015,150 L1062,243 L1108,167 L1154,233 L1200,182 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,225 L46,287 L92,229 L138,309 L185,234 L231,306 L277,223 L323,241 L369,217 L415,196 L462,196 L508,195 L554,168 L600,174 L646,184 L692,219 L738,186 L785,251 L831,210 L877,310 L923,280 L969,263 L1015,236 L1062,259 L1108,214 L1154,227 L1200,180 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-5.jpg')"></div>	</div>
+					<figcaption><span>05</span>Above the valley haze</figcaption>
+			</figure>
+					<figure class="tile tile--6" data-clip>
+					<div class="art" style="--h:298">
+		<span class="art__sun"></span>
+		<svg class="art__ridge art__ridge--far" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,142 L46,149 L92,53 L138,77 L185,50 L231,106 L277,102 L323,76 L369,71 L415,127 L462,117 L508,139 L554,165 L600,183 L646,146 L692,185 L738,125 L785,142 L831,125 L877,101 L923,104 L969,97 L1015,59 L1062,117 L1108,79 L1154,76 L1200,94 L1200,400 Z"/></svg>
+		<svg class="art__ridge art__ridge--near" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0,400 L0,245 L46,271 L92,254 L138,266 L185,214 L231,201 L277,194 L323,204 L369,182 L415,220 L462,182 L508,256 L554,235 L600,278 L646,286 L692,271 L738,216 L785,212 L831,176 L877,207 L923,185 L969,168 L1015,212 L1062,264 L1108,225 L1154,281 L1200,238 L1200,400 Z"/></svg>
+		<div class="photo" data-parallax style="background-image:url('assets/img/gallery-6.jpg')"></div>	</div>
+					<figcaption><span>06</span>Summit, 06:12</figcaption>
+			</figure>
+			</div>
+</section>
+<section class="cta" id="contact">
+	<div class="photo" data-parallax style="background-image:url('assets/img/cta.jpg')"></div>	<p class="eyebrow" data-reveal>05 · Contact</p>
+	<h2 class="cta__title"><span class="line"><span data-split-scroll>Your summit</span></span><span class="line"><em data-split-scroll>is waiting.</em></span></h2>
+	<a class="cta__btn" href="mailto:hello@example.com" data-magnetic><span>Plan<br>a climb</span></a>
+	<p class="cta__note" data-reveal>hello@example.com · Replies within two days</p>
+</section>
+</main>
+<footer class="footer">
+	<div class="footer__row">
+		<span>© 2026 Altitude Expedition Studio</span>
+		<span>A concept site. Designed and built from scratch.</span>
+		<a href="#top">Back to top ↑</a>
+	</div>
+	<div class="footer__word" aria-hidden="true">ALTITUDE</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
