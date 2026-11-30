@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "ink", "name": "Ink", "color": "#0a0c0f" },
+				{ "slug": "bone", "name": "Bone", "color": "#ece7dd" },
+				{ "slug": "ember", "name": "Ember", "color": "#ff5a1f" },
+				{ "slug": "mute", "name": "Mute", "color": "#8b9098" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{ "slug": "display", "name": "Manrope", "fontFamily": "Manrope, system-ui, sans-serif" },
+				{ "slug": "serif", "name": "Platypi", "fontFamily": "Platypi, Georgia, serif" }
+			]
+		},
+		"layout": { "contentSize": "720px", "wideSize": "1100px" }
+	}
+}

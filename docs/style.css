@@ -1,8 +1,17 @@
 /*
 Theme Name: Altitude
-Description: Animated one-page concept site for a mountain expedition studio. Hand-coded, no page builder, no JavaScript libraries.
-Version: 1.0.2
+Theme URI: https://github.com/ivezagod/altitude
+Author: ivezagod
+Author URI: https://github.com/ivezagod
+Description: Animated concept theme for a mountain expedition studio. Custom post type for expeditions, Customizer-editable home page, no page builder and no JavaScript libraries.
+Version: 1.1.0
+Requires at least: 6.3
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: altitude
+Tags: one-column, custom-menu, featured-images, translation-ready
 */
 
 @font-face { font-family: "Manrope"; src: url("assets/fonts/Manrope-VariableFont_wght.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
@@ -34,6 +43,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
 
 h2 { font-size: clamp(2.4rem, 6.2vw, 5.6rem); line-height: 0.98; letter-spacing: -0.04em; font-weight: 700; text-wrap: balance; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mute); }
+#top { position: absolute; top: 0; }
 .line { display: block; overflow: hidden; padding-bottom: 0.08em; }
 
 /* ---------- Chrome: progress bar, cursor, loader ---------- */
@@ -98,6 +108,7 @@ h2 { font-size: clamp(2.4rem, 6.2vw, 5.6rem); line-height: 0.98; letter-spacing:
 .btn:hover i { transform: translateX(6px); }
 
 /* Letter-by-letter titles */
+.wd { display: inline-block; white-space: nowrap; }
 .js [data-split] .ch, .js [data-split-scroll] .ch { display: inline-block; transform: translateY(110%) rotate(6deg); transition: transform 1s var(--ease); transition-delay: calc(var(--i) * 28ms + var(--d, 0ms)); }
 .is-loaded [data-split] .ch, [data-split-scroll].in .ch { transform: none; }
 .js .hero__eyebrow, .js .hero__foot, .js .hero__meta { opacity: 0; transform: translateY(24px); transition: opacity 1s 0.9s, transform 1s 0.9s var(--ease); }
@@ -218,6 +229,47 @@ h2 { font-size: clamp(2.4rem, 6.2vw, 5.6rem); line-height: 0.98; letter-spacing:
 .plain article + article { margin-top: 70px; }
 .plain__body a { color: var(--ember); text-decoration: underline; }
 .plain__body > * + * { margin-top: 1.1em; }
+
+/* ---------- Accessibility ---------- */
+.skip-link { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--bone); color: var(--ink); padding: 10px 16px; border-radius: 8px; font-weight: 700; transition: top 0.2s; }
+.skip-link:focus { top: 12px; }
+:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+
+/* The whole card is clickable through its title link. */
+.card__link::after { content: ""; position: absolute; inset: -100vh -100vw; z-index: 3; }
+.card { cursor: pointer; }
+
+.btn--ember { background: var(--ember); color: var(--ink); }
+.btn--ember::before { background: var(--bone); }
+
+/* ---------- Single expedition ---------- */
+.xp__hero { position: relative; height: 78vh; min-height: 480px; overflow: hidden; isolation: isolate; display: flex; align-items: flex-end; }
+.xp__hero .art { z-index: -1; }
+.xp__hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(10, 12, 15, 0.5), rgba(10, 12, 15, 0.05) 40%, var(--ink) 100%); }
+.xp__heading { padding: 0 var(--pad) clamp(28px, 6vh, 64px); width: 100%; }
+.xp__heading .eyebrow { color: var(--bone); margin-bottom: 18px; }
+.xp__heading .eyebrow a:hover { color: var(--ember); }
+.xp__title { font-size: clamp(2.3rem, 9vw, 8.5rem); line-height: 0.92; letter-spacing: -0.05em; font-weight: 800; text-transform: uppercase; }
+.xp__layout { display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: clamp(28px, 6vw, 110px); padding: clamp(40px, 8vh, 90px) var(--pad) clamp(60px, 12vh, 140px); align-items: start; }
+.xp__facts { margin: 0; border-top: 1px solid var(--line); position: sticky; top: 110px; }
+.xp__facts div { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.xp__facts dt { color: var(--mute); font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; }
+.xp__facts dd { margin: 0; font-weight: 700; text-align: right; }
+.xp__body { max-width: 40em; font-size: 1.1rem; line-height: 1.75; color: rgba(236, 231, 221, 0.86); }
+.xp__body > * + * { margin-top: 1.3em; }
+.xp__lead { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.25; letter-spacing: -0.03em; font-weight: 600; color: var(--bone); }
+.xp__nav { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.xp__nav a { padding: clamp(28px, 6vh, 60px) var(--pad); font-size: clamp(1.4rem, 3.4vw, 3rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1.05; transition: background 0.4s, color 0.4s; }
+.xp__nav a:hover { background: var(--ember); color: var(--ink); }
+.xp__nav small { display: block; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400; margin-bottom: 10px; opacity: 0.7; }
+.xp__next { text-align: right; border-left: 1px solid var(--line); }
+.plain--center { text-align: center; }
+.plain--center > * + * { margin-top: 22px; }
+
+@media (max-width: 860px) {
+	.xp__layout { grid-template-columns: 1fr; }
+	.xp__facts { position: static; }
+}
 
 /* ---------- Small screens ---------- */
 @media (max-width: 860px) {

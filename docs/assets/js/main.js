@@ -17,13 +17,21 @@
 		el.setAttribute( 'aria-label', text );
 		el.textContent = '';
 		el.style.setProperty( '--d', ( el.hasAttribute( 'data-split' ) ? n * 110 : ( n % 2 ) * 120 ) + 'ms' );
-		text.split( '' ).forEach( function ( ch, i ) {
-			var s = document.createElement( 'span' );
-			s.className = 'ch';
-			s.setAttribute( 'aria-hidden', 'true' );
-			s.style.setProperty( '--i', i );
-			s.innerHTML = ch === ' ' ? '&nbsp;' : ch;
-			el.appendChild( s );
+		// Letters are grouped per word so a line can only break between words.
+		var i = 0;
+		text.split( ' ' ).forEach( function ( word, w, all ) {
+			var wd = document.createElement( 'span' );
+			wd.className = 'wd';
+			wd.setAttribute( 'aria-hidden', 'true' );
+			word.split( '' ).forEach( function ( ch ) {
+				var s = document.createElement( 'span' );
+				s.className = 'ch';
+				s.style.setProperty( '--i', i++ );
+				s.textContent = ch;
+				wd.appendChild( s );
+			} );
+			el.appendChild( wd );
+			if ( w < all.length - 1 ) { el.appendChild( document.createTextNode( ' ' ) ); i++; }
 		} );
 	} );
 

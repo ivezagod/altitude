@@ -1,0 +1,8 @@
+/* Makes the block editor resemble the front end when writing an expedition. */
+@font-face { font-family: "Manrope"; src: url("../fonts/Manrope-VariableFont_wght.woff2") format("woff2"); font-weight: 200 800; }
+@font-face { font-family: "Platypi"; src: url("../fonts/Platypi-Italic-VariableFont_wght.woff2") format("woff2"); font-weight: 300 800; font-style: italic; }
+
+body { background: #0a0c0f; color: #ece7dd; font-family: "Manrope", system-ui, sans-serif; font-size: 18px; line-height: 1.7; }
+a { color: #ff5a1f; }
+h1, h2, h3 { letter-spacing: -0.03em; line-height: 1.05; }
+em { font-family: "Platypi", Georgia, serif; color: #ff5a1f; }
